@@ -1,3 +1,5 @@
+'use client'
+
 import { useState } from 'react'
 import { Plus, Minus, MapPin, ArrowRight } from 'lucide-react'
 import { flotheData } from '../data/flotheData'
